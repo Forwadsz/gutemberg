@@ -22,3 +22,9 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
+Après avoir indexé les livres (`python scripts/build_index.py`), tu peux construire le graphe Jaccard et le PageRank pour le classement et les suggestions :
+
+```bash
+python scripts/build_jaccard_graph.py
+```
+
