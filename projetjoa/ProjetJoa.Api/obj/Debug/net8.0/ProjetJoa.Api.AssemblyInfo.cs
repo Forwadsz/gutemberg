@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjetJoa.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1856cd251e3e849624d9bf1f154a07e478a093a4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjetJoa.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjetJoa.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
